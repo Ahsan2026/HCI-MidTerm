@@ -1,0 +1,64 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f4f7f6;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h2 { color: #2c3e50; margin-bottom: 15px; }
+
+canvas {
+    background: #ffffff;
+    border: 2px solid #34495e;
+    border-radius: 4px;
+    cursor: crosshair;
+    display: block;
+    margin: 0 auto;
+}
+
+.controls {
+    margin-bottom: 15px;
+    background: #ecf0f1;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.shortcut-list span {
+    margin: 0 10px;
+    font-size: 0.9em;
+}
+
+kbd {
+    background: #34495e;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+}
+
+.status-bar {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#modeStatus {
+    color: #e67e22;
+    text-transform: uppercase;
+}
+
+.instructions {
+    margin-top: 10px;
+    font-size: 0.85em;
+    color: #7f8c8d;
+}

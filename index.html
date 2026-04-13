@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PolyLine Editor - HCI Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>HCI PolyLine Editor</h2>
+        
+        <div class="controls">
+            <div class="shortcut-list">
+                <strong>Keyboard Shortcuts:</strong> 
+                <span><kbd>B</kbd> New Polyline</span>
+                <span><kbd>D</kbd> Delete Mode</span>
+                <span><kbd>M</kbd> Move Mode</span>
+                <span><kbd>R</kbd> Reset Canvas</span>
+                <span><kbd>Q</kbd> Quit</span>
+            </div>
+            <div class="status-bar">
+                Current Active Mode: <span id="modeStatus">DRAWING</span>
+            </div>
+        </div>
+
+        <canvas id="editorCanvas" width="800" height="500"></canvas>
+        
+        <div class="instructions">
+            <p>Tip: Click to add points. In <strong>Move Mode</strong>, drag a point to reposition it.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
